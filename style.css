@@ -1,0 +1,202 @@
+/* =========================
+   FONT & BASE STYLING
+========================= */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f3f4f3;
+    color: #222;
+    transition: background 0.4s ease, color 0.4s ease;
+}
+
+html {
+    scroll-padding-top: 80px;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar-nav .nav-link {
+    position: relative;
+    transition: color 0.3s ease;
+    font-size:large;
+    font-weight: bold;
+}
+
+.navbar-nav .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 10%;
+    width: 0%;
+    height: 2px;
+    background-color: #ffc107;
+    transition: 0.4s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #0e0e0e !important;
+    
+}
+
+.navbar-nav .nav-link:hover::after {
+    width: 80%;
+}
+
+.glassy-navbar {
+    background: rgba(194, 134, 4, 0.1);
+    border-bottom: 1px solid rgba(14, 14, 14, 0.1);
+    transition: all 0.3s;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 0;
+    background: linear-gradient(45deg, blue, red, yellow);
+    color: #fff;
+}
+
+.hero-section h1,
+.hero-section h4 {
+    line-height: 1.4;
+}
+
+.typed-text {
+    font-weight: 600;
+    color: #ffc107;
+    font-size: 1.5rem;
+}
+
+.cursor {
+    display: inline-block;
+    background-color: #ffc107;
+    width: 3px;
+    height: 1.5rem;
+    animation: blink 0.7s infinite;
+    vertical-align: bottom;
+}
+
+@keyframes blink {
+
+    0%,
+    50%,
+    100% {
+        opacity: 1;
+    }
+
+    25%,
+    75% {
+        opacity: 0;
+    }
+}
+
+/* =========================
+   SOCIAL ICONS
+========================= */
+.social-hover {
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-hover:hover {
+    transform: scale(1.8);
+    color: #f7f5ef !important;
+}
+
+/* =========================
+   IMAGE ANIMATIONS
+========================= */
+.animate-img {
+    transition: transform 0.8s ease-in-out;
+}
+
+/* =========================
+   GLASS CARD
+========================= */
+.glass-card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    color: inherit;
+    transition: 0.3s ease;
+}
+
+/* =========================
+   SKILL CARDS
+========================= */
+.skill-card {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   IMAGE HOVER FOR PROJECTS
+========================= */
+.glass-card img {
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glass-card img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+}
+
+/* =========================
+   FOOTER ICONS
+========================= */
+.footer-icon {
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-icon:hover {
+    color: #ffc107;
+    transform: scale(1.2);
+}
+
+/* =========================
+   DARK MODE
+========================= */
+body.dark-mode {
+    background: #121212;
+    color: #f1f1f1;
+}
+
+body.dark-mode .glassy-navbar {
+    background: rgba(0, 0, 0, 0.6);
+}
+
+body.dark-mode .glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode .navbar-nav .nav-link:hover::after {
+    background-color: #ffc107;
+}
+
+body.dark-mode .footer-icon:hover {
+    color: #f3f2ee;
+}
+
+/* =========================
+   CONTACT BG-COLOR
+========================= */
+.contact{
+    background:linear-gradient(45deg,red,yellow,green);
+    box-shadow:0px 0px 50px #686464;
+}
